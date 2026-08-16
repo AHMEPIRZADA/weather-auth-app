@@ -1,0 +1,67 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  transition: background 0.8s ease;
+  border-radius: 2rem;
+  background: linear-gradient(145deg, #0f172a, #1e293b);
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.topBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.loaderWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(255, 255, 255, 0.1);
+  border-top: 5px solid #60a5fa;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.footer {
+  margin-top: 2.5rem;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.85rem;
+  letter-spacing: 0.3px;
+}
+
+.sunny { background: linear-gradient(145deg, #1e3a5f, #0f172a); }
+.night { background: linear-gradient(145deg, #0b1120, #1a1a2e); }
+.cloudy { background: linear-gradient(145deg, #334155, #0f172a); }
+.rainy { background: linear-gradient(145deg, #1e293b, #0f172a); }
+.snowy { background: linear-gradient(145deg, #2d3a4a, #1e293b); }
+.foggy { background: linear-gradient(145deg, #2d3748, #1a202c); }
+.default { background: linear-gradient(145deg, #0f172a, #1e293b); }
+
+@media (max-width: 600px) {
+  .topBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

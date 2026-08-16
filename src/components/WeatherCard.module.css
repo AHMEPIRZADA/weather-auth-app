@@ -1,0 +1,158 @@
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(16px);
+  border-radius: 2.5rem;
+  padding: 2rem 2.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.cityName {
+  color: #f1f5f9;
+  font-size: 1.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconMap {
+  color: #60a5fa;
+  font-size: 1.4rem;
+}
+
+.localTime {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  margin-top: 2px;
+}
+
+.tempToggle {
+  display: flex;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 4px;
+  border-radius: 40px;
+}
+
+.tempBtn {
+  background: transparent;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 30px;
+  color: #94a3b8;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.25s;
+  display: flex;
+  align-items: center;
+}
+
+.tempBtn.active {
+  background: #60a5fa;
+  color: #0f172a;
+}
+
+.weatherMain {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.conditionIcon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.sunIcon {
+  font-size: 2.2rem;
+  color: #fbbf24;
+}
+
+.moonIcon {
+  font-size: 2.2rem;
+  color: #e2e8f0;
+}
+
+.weatherIcon {
+  width: 70px;
+  height: 70px;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.2));
+}
+
+.tempDisplay {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tempValue {
+  font-size: 4.2rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  line-height: 1;
+}
+
+.tempUnit {
+  font-size: 1.8rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.conditionText {
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-left: 6px;
+  width: 100%;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+}
+
+.detailIcon {
+  font-size: 1.6rem;
+  color: #60a5fa;
+}
+
+.detailItem strong {
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .card { padding: 1.5rem; }
+  .cityName { font-size: 1.4rem; }
+  .tempValue { font-size: 3.2rem; }
+  .weatherMain { gap: 1rem; }
+  .detailsGrid { grid-template-columns: 1fr 1fr; }
+}
