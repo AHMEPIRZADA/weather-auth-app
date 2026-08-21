@@ -1,20 +1,20 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { FaMapMarkerAlt } from 'react-icons/fa';
-import styles from './LocationBtn.module.css';
 
-const LocationBtn = ({ onLocation, loading }) => {
+function LocationBtn({ onLocationFetch }) {
+  const handleLocation = () => {
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition((position) => {
+        onLocationFetch({
+          lat: position.coords.latitude,
+          lon: position.coords.longitude,
+        });
+      });
+    }
+  };
+
   return (
-    <motion.button
-      className={styles.locationBtn}
-      onClick={onLocation}
-      disabled={loading}
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.95 }}
-    >
-      <FaMapMarkerAlt /> {loading ? 'Getting...' : 'Current Location'}
-    </motion.button>
+    <button onClick={handleLocation}>Current Location</button>
   );
-};
+}
 
 export default LocationBtn;
